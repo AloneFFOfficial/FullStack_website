@@ -1,0 +1,52 @@
+[
+    {
+        "name": "E-Commerce Platform",
+        "desc": "A full-stack e-commerce platform built with React, Node.js, and MongoDB. Features include user authentication, product management, shopping cart, and payment integration.",
+        "image": "ecommerce",
+        "category": "web",
+        "links": {
+            "view": "https://example.com",
+            "code": "https://github.com/example"
+        }
+    },
+    {
+        "name": "Task Management App",
+        "desc": "A collaborative task management application with real-time updates, built using React, Express.js, and Socket.io.",
+        "image": "taskapp",
+        "category": "web",
+        "links": {
+            "view": "https://example.com",
+            "code": "https://github.com/example"
+        }
+    },
+    {
+        "name": "Weather Dashboard",
+        "desc": "A responsive weather dashboard that displays current weather and forecasts using OpenWeatherMap API.",
+        "image": "weather",
+        "category": "web",
+        "links": {
+            "view": "https://example.com",
+            "code": "https://github.com/example"
+        }
+    },
+    {
+        "name": "Social Media App",
+        "desc": "A social media application with features like posts, comments, likes, and user profiles.",
+        "image": "social",
+        "category": "web",
+        "links": {
+            "view": "https://example.com",
+            "code": "https://github.com/example"
+        }
+    },
+    {
+        "name": "Portfolio Website",
+        "desc": "A modern portfolio website built with Next.js and Tailwind CSS, featuring responsive design and smooth animations.",
+        "image": "portfolio",
+        "category": "web",
+        "links": {
+            "view": "https://example.com",
+            "code": "https://github.com/example"
+        }
+    }
+]
